@@ -32,7 +32,7 @@ export function BeatCard({ beat, showPrice = true }: { beat: Beat; showPrice?: b
         <div className="hairline my-4" />
         <div className="flex items-center justify-between">
           <span className="eyebrow">
-            {beat.exclusiveSold ? "No longer available" : showPrice ? `From $${PRICES.lease} CAD` : ""}
+            {beat.exclusiveSold ? "No longer available" : showPrice ? `From $${PRICES.basic} CAD` : ""}
           </span>
           <span className="text-xs uppercase tracking-[0.16em] platinum-text">View beat</span>
         </div>

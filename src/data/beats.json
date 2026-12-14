@@ -1,0 +1,91 @@
+[
+  {
+    "slug": "tony",
+    "title": "Tony",
+    "bpm": 128,
+    "key": "G minor",
+    "mood": [
+      "Anthem",
+      "Trap soul"
+    ],
+    "description": "Slow-building anthem textures over a 128 BPM pocket in G minor.",
+    "artwork": "/beats/tony.jpg",
+    "preview": "/beats/tony.mp3",
+    "exclusiveSold": false
+  },
+  {
+    "slug": "shrimp",
+    "title": "Shrimp",
+    "bpm": 157,
+    "key": "G minor",
+    "mood": [
+      "Wavy",
+      "Hype",
+      "Bounce"
+    ],
+    "description": "Wavy 157 BPM bounce in G minor built for effortless energy.",
+    "artwork": "/beats/shrimp.jpg",
+    "preview": "/beats/shrimp.mp3",
+    "exclusiveSold": false
+  },
+  {
+    "slug": "sunnyside",
+    "title": "Sunnyside",
+    "bpm": 170,
+    "key": "Bb minor",
+    "mood": [
+      "Moody",
+      "Trap",
+      "Upbeat"
+    ],
+    "description": "A driving trap groove with a punchy melody.",
+    "artwork": "/beats/sunnyside.jpg",
+    "preview": "/beats/sunnyside.mp3",
+    "exclusiveSold": false
+  },
+  {
+    "slug": "30-satelite",
+    "title": "Orbit",
+    "bpm": 168,
+    "key": "D minor",
+    "mood": [
+      "Moody",
+      "Trap",
+      "Upbeat"
+    ],
+    "description": "Melodic rage and punchy drums.",
+    "artwork": "/beats/30-satelite.jpg",
+    "preview": "/beats/30-satelite.mp3",
+    "exclusiveSold": false
+  },
+  {
+    "slug": "laser",
+    "title": "Laser",
+    "bpm": 170,
+    "key": "E minor",
+    "mood": [
+      "Moody",
+      "Trap",
+      "Upbeat"
+    ],
+    "description": "A driving trap groove with a punchy melody.",
+    "artwork": "/beats/laser.jpg",
+    "preview": "/beats/laser.mp3",
+    "exclusiveSold": false
+  },
+  {
+    "slug": "walk-it",
+    "title": "Walk It",
+    "bpm": 155,
+    "key": "E minor",
+    "mood": [
+      "Moody",
+      "Trap",
+      "Upbeat"
+    ],
+    "description": "A driving trap groove with a moody edge \u2014 energy that still moves.",
+    "artwork": "/images/pendant-lol.jpg",
+    "preview": "/beats/walk-it.mp3",
+    "exclusiveSold": false
+  }
+]

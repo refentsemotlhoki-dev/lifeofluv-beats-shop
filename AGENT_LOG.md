@@ -42,6 +42,15 @@ The store operates on a **3-tier licensing model** (CAD):
 - `src/components/licence-table.tsx`: 4-column matrix comparing 13 licensing rights across tiers.
 - `src/data/legal.ts`: Source of truth for legal contracts (`BASIC_AGREEMENT`, `UNLIMITED_AGREEMENT`, `EXCLUSIVE_AGREEMENT`, `SITE_TERMS`, `SPLIT_SHEET`).
 
+### Beat Catalog & Local "Beat Drop" Automation
+- `src/data/beats.json`: Static local beat catalog (newest first) — loaded directly by `src/lib/beats.ts` with zero Supabase DB or Supabase Storage calls for public pages.
+- `public/beats/`: Lightweight 192kbps `.mp3` previews and `.jpg` thumbnails served free via Vercel CDN.
+- `scripts/beat-drop.mjs` (`npm run beat:drop`): Local processor triggered automatically by macOS LaunchAgent `~/Library/LaunchAgents/com.lifeofluv.beatdrop.plist` watching `/Users/fentse/Desktop/LifeOfLuv Documentation/LOL website /Beat Drop`.
+  - Extracts `.jpg` thumbnail from dropped `.mp4`/image via `/usr/local/bin/ffmpeg`.
+  - Converts `.wav` to `.mp3` preview via `/usr/local/bin/ffmpeg`.
+  - Archives original `.wav` + `.mp4` into `Beat Drop/Published/<slug>/`.
+  - Prepends beat to `src/data/beats.json`, commits, and pushes to `main` (triggering Vercel deploy).
+
 ### Backend (Supabase Edge Functions & Database)
 - `supabase/functions/create-checkout/index.ts`:
   - Validates `licenceType` (`basic`, `lease`, `exclusive`).
