@@ -1,5 +1,19 @@
 [
   {
+    "slug": "rocket",
+    "title": "Rocket",
+    "bpm": 106,
+    "key": "C minor",
+    "mood": [
+      "Hard",
+      "Melodic"
+    ],
+    "description": "Runs 106 BPM in C minor with a hard / melodic feel throughout.",
+    "artwork": "/beats/rocket.jpg",
+    "preview": "/beats/rocket.mp3",
+    "exclusiveSold": false
+  },
+  {
     "slug": "victoria",
     "title": "Victoria",
     "bpm": 168,
