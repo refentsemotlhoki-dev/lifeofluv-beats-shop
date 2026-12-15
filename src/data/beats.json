@@ -1,5 +1,19 @@
 [
   {
+    "slug": "clip",
+    "title": "Clip",
+    "bpm": 150,
+    "key": "G# major",
+    "mood": [
+      "Trap soul",
+      "Bounce"
+    ],
+    "description": "Runs 150 BPM in G# major with a trap soul / bounce feel throughout.",
+    "artwork": "/beats/clip.jpg",
+    "preview": "/beats/clip.mp3",
+    "exclusiveSold": false
+  },
+  {
     "slug": "mystic",
     "title": "Mystic",
     "bpm": 122,
