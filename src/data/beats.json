@@ -1,5 +1,19 @@
 [
   {
+    "slug": "victoria",
+    "title": "Victoria",
+    "bpm": 168,
+    "key": "G# minor",
+    "mood": [
+      "Cinematic",
+      "Aggressive"
+    ],
+    "description": "Slow-building cinematic textures over a 168 BPM pocket in G# minor.",
+    "artwork": "/beats/victoria.jpg",
+    "preview": "/beats/victoria.mp3",
+    "exclusiveSold": false
+  },
+  {
     "slug": "rollie",
     "title": "Rollie",
     "bpm": 132,
