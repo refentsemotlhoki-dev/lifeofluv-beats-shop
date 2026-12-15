@@ -1,5 +1,19 @@
 [
   {
+    "slug": "rollie",
+    "title": "Rollie",
+    "bpm": 132,
+    "key": "E minor",
+    "mood": [
+      "Smooth",
+      "Drill"
+    ],
+    "description": "Smooth drums and a E minor progression made for a 132 BPM session.",
+    "artwork": "/beats/rollie.jpg",
+    "preview": "/beats/rollie.mp3",
+    "exclusiveSold": false
+  },
+  {
     "slug": "tony",
     "title": "Tony",
     "bpm": 128,
@@ -83,7 +97,7 @@
       "Trap",
       "Upbeat"
     ],
-    "description": "A driving trap groove with a moody edge \u2014 energy that still moves.",
+    "description": "A driving trap groove with a moody edge — energy that still moves.",
     "artwork": "/images/pendant-lol.jpg",
     "preview": "/beats/walk-it.mp3",
     "exclusiveSold": false
