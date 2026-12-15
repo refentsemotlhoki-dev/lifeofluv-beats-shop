@@ -15,7 +15,7 @@
  *   3. Converts the .wav to a fast-loading 192k .mp3 preview using ffmpeg.
  *   4. Parses Title, BPM, and Key from the folder/filename (or embedded audio tags).
  *   5. Prepends the beat to src/data/beats.json and saves assets to public/beats/.
- *   6. Moves original .wav + .mp4 safely into Beat Drop/Published/<slug>/.
+ *   6. Moves original .wav + .mp4 safely into Beat Drop/Published/.
  *   7. Commits and pushes to GitHub (main) so Vercel auto-deploys live.
  */
 
@@ -539,11 +539,21 @@ async function main() {
         continue;
       }
 
-      // Archive original files safely
-      const archiveTarget = path.join(PUBLISHED_DIR, slug);
-      fs.mkdirSync(archiveTarget, { recursive: true });
+      // Archive original files loosely in Published/ (avoiding overwrites on name collision)
+      fs.mkdirSync(PUBLISHED_DIR, { recursive: true });
       for (const f of job.allFiles) {
-        const dest = path.join(archiveTarget, path.basename(f));
+        const base = path.basename(f);
+        let dest = path.join(PUBLISHED_DIR, base);
+        if (fs.existsSync(dest)) {
+          dest = path.join(PUBLISHED_DIR, `${slug}-${base}`);
+        }
+        if (fs.existsSync(dest)) {
+          const ext = path.extname(base);
+          const name = path.basename(base, ext);
+          let n = 2;
+          while (fs.existsSync(path.join(PUBLISHED_DIR, `${slug}-${name}-${n}${ext}`))) n++;
+          dest = path.join(PUBLISHED_DIR, `${slug}-${name}-${n}${ext}`);
+        }
         fs.renameSync(f, dest);
       }
       if (job.sourceFolder && fs.existsSync(job.sourceFolder)) {

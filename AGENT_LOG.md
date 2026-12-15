@@ -48,7 +48,7 @@ The store operates on a **3-tier licensing model** (CAD):
 - `scripts/beat-drop.mjs` (`npm run beat:drop`): Local processor triggered automatically by macOS LaunchAgent `~/Library/LaunchAgents/com.lifeofluv.beatdrop.plist` watching `/Users/fentse/Desktop/LifeOfLuv Documentation/LOL website /Beat Drop`.
   - Extracts `.jpg` thumbnail from dropped `.mp4`/image via `/usr/local/bin/ffmpeg`.
   - Converts `.wav` to `.mp3` preview via `/usr/local/bin/ffmpeg`.
-  - Archives original `.wav` + `.mp4` into `Beat Drop/Published/<slug>/`.
+  - Archives original `.wav` + `.mp4` loosely into `Beat Drop/Published/`.
   - Prepends beat to `src/data/beats.json`, commits, and pushes to `main` (triggering Vercel deploy).
 
 ### Backend (Supabase Edge Functions & Database)
