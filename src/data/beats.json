@@ -1,5 +1,19 @@
 [
   {
+    "slug": "mystic",
+    "title": "Mystic",
+    "bpm": 122,
+    "key": "A minor",
+    "mood": [
+      "Trap",
+      "Gritty"
+    ],
+    "description": "Runs 122 BPM in A minor with a trap / gritty feel throughout.",
+    "artwork": "/beats/mystic.jpg",
+    "preview": "/beats/mystic.mp3",
+    "exclusiveSold": false
+  },
+  {
     "slug": "rocket",
     "title": "Rocket",
     "bpm": 106,
